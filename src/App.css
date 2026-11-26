@@ -1,0 +1,25 @@
+.app-container {
+  max-width: 820px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.event-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  padding: 6px 12px;
+}
+
+button:hover {
+  background: #f1f5f9;
+}
